@@ -1,0 +1,11 @@
+[settings]
+pin = true
+
+[tools]
+hk = "latest"
+lua = "latest"
+stylua = "latest"
+actionlint = "latest"
+
+[tasks.pre-commit]
+run = "hk run pre-commit"
